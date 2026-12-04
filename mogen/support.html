@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support | Mogen</title>
+<meta name="description" content="Contact and frequently asked questions for Mogen.">
+<link rel="icon" href="/assets/mogen.png">
+<meta name="color-scheme" content="light dark">
+<link rel="preload" href="/assets/fonts/Geist-Variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="alternate" hreflang="en" href="/mogen/support.html">
+<link rel="alternate" hreflang="vi" href="/mogen/support-vi.html">
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/site.js" defer></script>
+</head>
+<body>
+
+<header class="nav">
+    <div class="container">
+        <div class="crumbs">
+            <a class="brand" href="/"><img class="brand-mark" src="/assets/brand/mark.svg" alt="" width="28" height="28"><span class="brand-name">Elight Labs</span></a>
+            <span class="sep" aria-hidden="true">/</span>
+            <a class="app-crumb" href="/mogen/"><img src="/assets/mogen.png" alt="" width="26" height="26">Mogen</a>
+        </div>
+        <nav aria-label="Main">
+            <a href="/mogen/support.html" aria-current="page" data-keep>Support</a>
+            <a href="/privacy-policy.html#mogen">Privacy</a>
+            <a href="/mogen/terms.html">Terms</a>
+            <a class="lang" href="/mogen/support-vi.html" data-keep>Tiếng Việt</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container doc-layout single">
+    <div class="doc-head">
+        <a class="doc-app" href="/mogen/"><img src="/assets/mogen.png" alt="" width="36" height="36">Mogen</a>
+        <h1>Mogen support</h1>
+        <p>We read every email and usually reply within two business days.</p>
+    </div>
+    <article class="doc">
+<h2>Contact</h2>
+<p>Email: <a href="mailto:hoangtuan.dev.deli.inc@gmail.com?subject=Mogen%20support">hoangtuan.dev.deli.inc@gmail.com</a><br>
+Developer: <strong>Elight Labs</strong></p>
+<p>To help us fix things faster, please include your device and iOS version (for example iOS 18.2),
+the app version (from the App Store), your server's operating system, and the steps to reproduce the
+problem with a screenshot if you can. Never send us private keys or passwords.</p>
+
+<h2>Getting started</h2>
+<details>
+<summary>What do I need on the server?</summary>
+<p>Any Linux or Unix host you can reach over SSH, with <code>tmux</code> installed. For persistent
+coding-agent sessions, install the agent's command-line tool on the server and sign in to it there
+once. Mogen itself only needs SSH access.</p>
+</details>
+
+<details>
+<summary>How do I connect the first time?</summary>
+<p>Add a host with its address, port and username. Mogen can generate an Ed25519 key for you; use
+"Install key" (over a password) or copy the public key into the server's
+<code>~/.ssh/authorized_keys</code> yourself. Then open the host and the terminal connects.</p>
+</details>
+
+<h2>Common questions</h2>
+<details>
+<summary>Why does my session survive after I close the app?</summary>
+<p>Your work runs inside <code>tmux</code> on the server, not on the phone. When iOS suspends the app
+the connection drops, but tmux keeps the session running. Reopening Mogen reattaches the same window.</p>
+</details>
+
+<details>
+<summary>My session did not reattach</summary>
+<p>Mogen reattaches by tmux session name. If the server rebooted, or the tmux session was killed on the
+server, there is nothing to reattach to and a new session is created. tmux does not survive a server
+restart unless you set that up on the server yourself.</p>
+</details>
+
+<details>
+<summary>A changed working directory or environment variable did not take effect</summary>
+<p>tmux applies the working directory and environment only when a session is first created. Reattaching
+an existing session keeps the old values. Use "Reset" on the session to kill and recreate it with the
+new settings.</p>
+</details>
+
+<details>
+<summary>Connection fails or times out</summary>
+<p>Check the host, port and that your firewall allows SSH. For key auth, make sure the public key is in
+the server's <code>authorized_keys</code>. For password auth, confirm the password is saved on the host.</p>
+</details>
+
+<details>
+<summary>Where are my keys and passwords stored?</summary>
+<p>Only in the iOS Keychain on your device. Private keys are marked non-exportable and are never
+uploaded. Details are in the <a href="/privacy-policy.html#mogen">privacy policy</a>.</p>
+</details>
+    </article>
+</main>
+
+<footer class="footer">
+    <div class="container">
+        <span>&copy; 2026 <a href="/">Elight Labs</a></span>
+        <nav aria-label="Footer">
+            <a href="/mogen/">Mogen</a>
+            <a href="/mogen/support.html">Support</a>
+            <a href="/privacy-policy.html#mogen">Privacy</a>
+            <a href="/mogen/terms.html">Terms</a>
+            <a href="/mogen/support-vi.html">Tiếng Việt</a>
+        </nav>
+    </div>
+</footer>
+</body>
+</html>

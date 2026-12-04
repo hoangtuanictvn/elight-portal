@@ -29,7 +29,7 @@
 <main class="container doc-layout">
     <div class="doc-head">
         <h1>Privacy Policy</h1>
-        <p class="updated">Effective date: November 9, 2026</p>
+        <p class="updated">Effective date: December 4, 2026</p>
 
         <p>This privacy policy applies to the following mobile apps made by Anh Tuan Hoang, publishing as
         <strong>Elight Labs</strong> ("we", "us"):</p>
@@ -41,6 +41,7 @@
             <li><a href="#simple-reader"><img src="/assets/simple-reader.png" alt="" width="32" height="32"><strong>Simple Reader</strong> <span>(Android)</span></a></li>
             <li><a href="#egg-island"><img src="/assets/egg-island.png" alt="" width="32" height="32"><strong>Egg Island</strong> <span>(iPhone and Android)</span></a></li>
             <li><a href="#dumpcam"><img src="/assets/dumpcam.png" alt="" width="32" height="32"><strong>DumpCam</strong> <span>(Android)</span></a></li>
+            <li><a href="#mogen"><img src="/assets/mogen.png" alt="" width="32" height="32"><strong>Mogen</strong> <span>(iPhone and iPad)</span></a></li>
         </ul>
         <p>It explains what information each app handles, how it is used and shared, and the choices you
         have. Sections 1, 2 and 4–11 apply to all apps; section 3 describes each app.</p>
@@ -78,7 +79,8 @@
     <li>Egg Island (iPhone and Android), DumpCam (Android) and the Android versions of Elight Studio,
         Slomoly and Rabese show ads from Google AdMob. Google collects some device information to show and measure ads,
         as described in section 4. Maneki Dict, Simple Reader and the iPhone versions of Slomoly and
-        Rabese show no ads.</li>
+        Rabese show no ads. Mogen is an SSH client: it connects only to servers you set up, keeps your keys
+        and passwords in the iOS Keychain, and has no ads, no analytics and no servers of ours.</li>
 </ul>
 
 <h2 id="information"><span class="num">2.</span> Information we collect</h2>
@@ -303,6 +305,30 @@ policy applies.</p>
         share them yourself. "Share" opens Android's share sheet, and the app you choose there handles
         what you send under its own privacy policy. "Contact us" opens your email app addressed to us.
         Nothing is sent unless you send it yourself.</li>
+</ul>
+</section>
+
+<section class="app-block" id="mogen">
+<h3><img src="/assets/mogen.png" alt="" width="40" height="40">Mogen (iPhone and iPad)</h3>
+<ul>
+    <li><strong>Connection details and credentials</strong>: the hosts you add (address, port, username),
+        the SSH private keys Mogen generates, and any passwords you choose to save are stored only in the
+        iOS Keychain on your device. Private keys are marked non-exportable. None of this is ever uploaded
+        to us.</li>
+    <li><strong>On-device data</strong>: your session list, each session's working directory and
+        environment variables, and the display-name labels you set are stored only in the app's private
+        storage. Remove them in the app or by uninstalling it.</li>
+    <li><strong>Your servers</strong>: Mogen connects only to the SSH servers you configure, to carry your
+        terminal, file-transfer (SFTP) and command traffic. That data passes directly between your device
+        and your server and never through us, because we run no servers for this app. What your server does
+        with it is outside the app and this policy.</li>
+    <li><strong>No ads, no tracking</strong>: no advertising, no advertising identifier, no third-party
+        analytics or crash-reporting SDKs, no location, and no user accounts.</li>
+    <li><strong>Host key verification</strong>: this version does not yet verify a server's host key on
+        connection, so a hostile network could intercept a connection. Connect only on networks you trust.
+        This is a security limitation, not data we collect.</li>
+    <li><strong>Feedback</strong>: "Support" opens your email app addressed to us. Nothing is sent unless
+        you send it yourself; please never include private keys or passwords.</li>
 </ul>
 </section>
 

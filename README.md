@@ -8,7 +8,7 @@ folders: edit pages here.
 | --- | --- |
 | `/` | Elight Labs landing page: one card per app, each linking only to the app's own page |
 | `/app-ads.txt` | AdMob authorized sellers, must stay at the domain root |
-| `/privacy-policy.html` | Shared privacy policy for all apps (anchors `#elight-studio`, `#slomoly`, `#rabese`, `#maneki-dict`, `#simple-reader`, `#egg-island`); linked from Google Play, App Store and AdMob |
+| `/privacy-policy.html` | Shared privacy policy for all apps (anchors `#elight-studio`, `#slomoly`, `#rabese`, `#maneki-dict`, `#simple-reader`, `#egg-island`, `#dumpcam`, `#mogen`); linked from Google Play, App Store and AdMob |
 | `/privacy-policy-vi.html` | Vietnamese version |
 | `/elight-studio/` | Elight Studio site: `index`, `support` |
 | `/slomoly/` | Slomoly site: `index`, `support`, `terms` |
@@ -16,6 +16,7 @@ folders: edit pages here.
 | `/maneki-dict/` | Maneki Dict (Japanese–Vietnamese dictionary, `com.deli.edu.quickdict`) intro site, Vietnamese: `index` (app details and screenshots), `support`, `terms`; privacy lives only in the shared policy |
 | `/simple-reader/` | Simple Reader (PDF/DjVu reader, `com.delight.ereader`) site, English: `index`, `support`; privacy lives only in the shared policy |
 | `/egg-island/` | Egg Island (merge puzzle game, `xyz.moonraise.eggisland`) site, English + `-vi`: `index`, `support`, `terms`, `delete-data` (Google Play data deletion URL). Its privacy section is the only one describing a leaderboard, analytics, purchases and iOS tracking |
+| `/mogen/` | Mogen (SSH terminal client, iPhone + iPad, `xyz.moonraise.mogen`) site, English + `-vi`: `index`, `support`, `terms`; privacy at `/privacy-policy.html#mogen`. No ads, no analytics; credentials stay in the iOS Keychain |
 | `/brand/` | Brand guidelines: logo, colors, type, logo downloads |
 | `/assets/` | Shared CSS/JS (`site.css`, `site.js`, landing-only `home.css`), Geist font, app icons, logo files in `assets/brand/` |
 

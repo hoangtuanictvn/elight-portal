@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mogen: SSH Terminal Client | Elight Labs</title>
+<meta name="description" content="Ứng dụng terminal SSH gốc cho iPhone và iPad, giữ phiên shell và coding agent chạy liên tục trong tmux trên máy chủ của bạn. Kết nối lại và tiếp tục đúng chỗ đã dừng.">
+<link rel="icon" href="/assets/mogen.png">
+<link rel="apple-touch-icon" href="/assets/mogen.png">
+<meta name="color-scheme" content="light dark">
+<link rel="preload" href="/assets/fonts/Geist-Variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="alternate" hreflang="en" href="/mogen/">
+<link rel="alternate" hreflang="vi" href="/mogen/index-vi.html">
+<link rel="stylesheet" href="/assets/site.css">
+<script>document.documentElement.classList.add("js")</script>
+<script src="/assets/site.js" defer></script>
+<script src="https://unpkg.com/@phosphor-icons/web@2.1.1" defer></script>
+</head>
+<body>
+
+<header class="nav">
+    <div class="container">
+        <div class="crumbs">
+            <a class="brand" href="/index-vi.html"><img class="brand-mark" src="/assets/brand/mark.svg" alt="" width="28" height="28"><span class="brand-name">Elight Labs</span></a>
+            <span class="sep" aria-hidden="true">/</span>
+            <a class="app-crumb" href="/mogen/index-vi.html"><img src="/assets/mogen.png" alt="" width="26" height="26">Mogen</a>
+        </div>
+        <nav aria-label="Chính">
+            <a href="#features">Tính năng</a>
+            <a href="/mogen/support-vi.html" data-keep>Hỗ trợ</a>
+            <a href="/privacy-policy-vi.html#mogen">Quyền riêng tư</a>
+            <a href="/mogen/terms-vi.html">Điều khoản</a>
+            <a class="lang" href="/mogen/" data-keep>English</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+<section class="app-hero">
+    <div class="container">
+        <div>
+            <div class="app-id rise">
+                <img src="/assets/mogen.png" alt="Biểu tượng Mogen" width="64" height="64">
+                <div><strong>Mogen</strong><span>Ứng dụng terminal SSH · iPhone và iPad</span></div>
+            </div>
+            <h1 class="rise" style="--d:.06s">Mogen: SSH Terminal Client</h1>
+            <p class="lead rise" style="--d:.12s">Chạy phiên terminal lâu dài trên máy chủ của riêng bạn và
+            kết nối lại từ bất cứ đâu. Mogen giữ shell và coding agent sống trong tmux, nên bạn có thể đóng
+            ứng dụng, quay lại sau và tiếp tục đúng chỗ đã dừng.</p>
+            <div class="stores rise" style="--d:.18s">
+                <a class="btn btn-primary" href="#features">Xem tính năng <span class="arrow" aria-hidden="true">→</span></a>
+                <a class="btn btn-ghost" href="/mogen/support-vi.html">Hỗ trợ</a>
+            </div>
+        </div>
+        <div class="hero-visual rise" style="--d:.15s">
+            <div class="hero-art"><img src="/assets/mogen.png" alt="" width="256" height="256" fetchpriority="high"></div>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="features">
+    <div class="container">
+        <h2 class="reveal">Phiên làm việc tồn tại lâu hơn ứng dụng.</h2>
+        <div class="features">
+            <div class="feature reveal">
+                <i class="ph ph-terminal-window" aria-hidden="true"></i>
+                <h3>Phiên liên tục</h3>
+                <p>Công việc của bạn chạy trong tmux trên máy chủ, không phải trên điện thoại. Khi iOS tạm
+                dừng Mogen, phiên vẫn tiếp tục chạy phía máy chủ. Mở lại ứng dụng là gắn lại đúng cửa sổ ngay
+                lập tức, không mất ngữ cảnh.</p>
+            </div>
+            <div class="feature reveal" style="--d:.08s">
+                <i class="ph ph-keyboard" aria-hidden="true"></i>
+                <h3>Terminal thực thụ</h3>
+                <p>Terminal xterm-256color đầy đủ với thanh phím cho mũi tên, Esc, Tab, Ctrl và các phím mà
+                shell cần. Hoạt động trên iPhone và iPad, dọc hoặc ngang, có hỗ trợ bàn phím cứng.</p>
+            </div>
+            <div class="feature reveal">
+                <i class="ph ph-folders" aria-hidden="true"></i>
+                <h3>Tệp và mã nguồn</h3>
+                <p>Duyệt hệ thống tệp từ xa qua SFTP, mở và sửa tệp trong trình soạn thảo mã với tô màu cú
+                pháp cho Swift, Python, JavaScript, TypeScript, Go, Rust, Bash và nhiều hơn, kèm xem trước
+                Markdown.</p>
+            </div>
+            <div class="feature reveal" style="--d:.08s">
+                <i class="ph ph-robot" aria-hidden="true"></i>
+                <h3>Chạy coding agent</h3>
+                <p>Khởi chạy coding agent dòng lệnh trong một phiên và để chúng tiếp tục chạy trên máy chủ.
+                Quản lý nhiều máy chủ và nhiều phiên, mỗi phiên có thư mục làm việc và biến môi trường
+                riêng.</p>
+            </div>
+            <div class="feature reveal">
+                <i class="ph ph-key" aria-hidden="true"></i>
+                <h3>Khóa nằm trên thiết bị</h3>
+                <p>Khóa Ed25519 được tạo trên thiết bị và lưu trong iOS Keychain. Cài khóa một chạm thêm khóa
+                công khai vào tệp authorized_keys của máy chủ. Kết nối bằng khóa hoặc mật khẩu.</p>
+            </div>
+            <div class="feature reveal" style="--d:.08s">
+                <i class="ph ph-shield-check" aria-hidden="true"></i>
+                <h3>Không quảng cáo, không theo dõi</h3>
+                <p>Không quảng cáo, không analytics bên thứ ba, không tài khoản. Mogen chỉ kết nối tới những
+                máy chủ bạn cấu hình, và thông tin đăng nhập không bao giờ rời khỏi thiết bị.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="help">
+    <div class="container">
+        <div class="panel reveal">
+            <h2>Quyền riêng tư và hỗ trợ</h2>
+            <div class="stores">
+                <a class="btn btn-ghost" href="/privacy-policy-vi.html#mogen">Chính sách quyền riêng tư</a>
+                <a class="btn btn-ghost" href="/mogen/terms-vi.html">Điều khoản sử dụng</a>
+                <a class="btn btn-ghost" href="/mogen/support-vi.html">Hỗ trợ</a>
+            </div>
+        </div>
+    </div>
+</section>
+</main>
+
+<footer class="footer">
+    <div class="container">
+        <span>&copy; 2026 <a href="/index-vi.html">Elight Labs</a></span>
+        <nav aria-label="Chân trang">
+            <a href="/index-vi.html">Trang chủ</a>
+            <a href="/mogen/support-vi.html">Hỗ trợ</a>
+            <a href="/mogen/terms-vi.html">Điều khoản</a>
+            <a href="/privacy-policy-vi.html#mogen">Quyền riêng tư</a>
+            <a href="/mogen/">English</a>
+        </nav>
+    </div>
+</footer>
+</body>
+</html>
