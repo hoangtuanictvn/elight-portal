@@ -29,7 +29,7 @@
 <main class="container doc-layout">
     <div class="doc-head">
         <h1>Privacy Policy</h1>
-        <p class="updated">Effective date: December 4, 2026</p>
+        <p class="updated">Effective date: December 8, 2026</p>
 
         <p>This privacy policy applies to the following mobile apps made by Anh Tuan Hoang, publishing as
         <strong>Elight Labs</strong> ("we", "us"):</p>
@@ -70,16 +70,18 @@
     <li>Egg Island is the one exception to the next two points: it has an online leaderboard, uses
         Firebase analytics and crash reports, offers in-app purchases, and on iPhone asks for your
         permission to track. Its section below lists exactly what it sends.</li>
-    <li>Our other apps have no user accounts. Besides Egg Island, only the Android versions of Rabese
-        (analytics and crash reports) and Slomoly (analytics, crash reports and performance data) use Firebase; their sections below list
+    <li>Our other apps have no user accounts. Besides Egg Island, the Android version of Rabese
+        (analytics and crash reports) and both the iPhone and Android versions of Slomoly
+        (analytics, crash reports and performance data) use Firebase; their sections below list
         what they send.</li>
     <li>We do not collect personal information such as your name, email address, phone number,
         contacts or location. The only thing you type that leaves your device is the Egg Island
         leaderboard name you choose.</li>
-    <li>Egg Island (iPhone and Android), DumpCam (Android) and the Android versions of Elight Studio,
-        Slomoly and Rabese show ads from Google AdMob. Google collects some device information to show and measure ads,
-        as described in section 4. Maneki Dict, Simple Reader and the iPhone versions of Slomoly and
-        Rabese show no ads. Mogen is an SSH client: it connects only to servers you set up, keeps your keys
+    <li>Egg Island (iPhone and Android), DumpCam (Android), Slomoly (iPhone and Android) and the
+        Android versions of Elight Studio and Rabese show ads from Google AdMob. Google collects some
+        device information to show and measure ads, as described in section 4. Slomoly also offers an
+        optional "Pro" purchase that removes ads and the watermark. Maneki Dict, Simple Reader and the
+        iPhone version of Rabese show no ads. Mogen is an SSH client: it connects only to servers you set up, keeps your keys
         and passwords in the iOS Keychain, and has no ads, no analytics and no servers of ours.</li>
 </ul>
 
@@ -119,17 +121,23 @@ policy applies.</p>
         Slomoly cannot read your library. On Android, exports are saved to
         <code>Movies/Slomoly</code>. Videos and songs you import are the ones you choose in the
         system picker.</li>
-    <li><strong>iPhone</strong>: no ads, no tracking across apps or websites, and no third-party
-        advertising, analytics or crash-reporting SDKs.</li>
-    <li><strong>Android</strong>: supported by ads from Google AdMob: a banner on the home screen, and
-        an optional rewarded video you can watch to export without the watermark. See section 4.</li>
-    <li><strong>Analytics (Android)</strong>: Firebase Analytics records how the app is used (sessions,
+    <li><strong>Ads (iPhone and Android)</strong>: supported by ads from Google AdMob: a banner on the
+        home screen, and an optional rewarded video you can watch to export without the watermark. On
+        iPhone you are asked for App Tracking Transparency permission; in the EEA and UK you are asked
+        for consent first. See section 4.</li>
+    <li><strong>Slomoly Pro (iPhone and Android)</strong>: an optional purchase removes ads and the
+        watermark and lets you export clean without watching an ad &mdash; a monthly or yearly
+        auto-renewing subscription, or a one-time lifetime unlock. Apple (iPhone) or Google (Android)
+        processes the payment; RevenueCat, our subscription provider, receives the purchase receipt and
+        an anonymous purchaser ID so your Pro status works across your devices and can be restored. We
+        never see your card details or store account. AI Smooth and 4K export stay free for everyone.</li>
+    <li><strong>Analytics (iPhone and Android)</strong>: Firebase Analytics records how the app is used (sessions,
         screens and tools opened, exports started and finished, ad events) under an ID that Firebase
         generates, with the device model, Android version and an approximate location derived from the
         IP address. It never includes your videos, songs or project contents, does not use the
         advertising ID and is not used for ad personalization. In the EEA and UK it starts only after
         the consent step and follows your ad consent choices.</li>
-    <li><strong>Crash reports and performance (Android)</strong>: Firebase Crashlytics sends crash
+    <li><strong>Crash reports and performance (iPhone and Android)</strong>: Firebase Crashlytics sends crash
         reports (device model and chip, Android version, where in the code the crash happened, and
         what the app was doing: which AI Smooth engine it uses and the settings of an export in
         progress). Firebase Performance Monitoring measures how long the app takes to start, how
@@ -333,11 +341,11 @@ policy applies.</p>
 </section>
 
 <h2 id="advertising"><span class="num">4.</span> Advertising (Google AdMob)</h2>
-<p>This section applies to Egg Island (iPhone and Android), DumpCam (Android) and to Elight Studio,
-Slomoly and Rabese for Android. We do not collect data for ads ourselves. To show, limit and measure ads and to prevent fraud,
+<p>This section applies to Egg Island (iPhone and Android), DumpCam (Android), Slomoly (iPhone and
+Android) and to Elight Studio and Rabese for Android. We do not collect data for ads ourselves. To show, limit and measure ads and to prevent fraud,
 Google's Mobile Ads SDK collects and processes:</p>
 <ul>
-    <li>your device's advertising ID (on iPhone, only if you allow tracking in Egg Island),</li>
+    <li>your device's advertising ID (on iPhone, only if you allow tracking in Egg Island or Slomoly),</li>
     <li>your IP address and the approximate location derived from it,</li>
     <li>device information (model, operating system, language, network type) and app
         information,</li>
