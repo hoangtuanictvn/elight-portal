@@ -88,11 +88,11 @@ section { scroll-margin-top: 72px; }
 .t-egg .tile-text { max-width: 58%; }
 .t-maneki { grid-column: span 7; }
 .t-maneki .tile-shot { width: 190px; top: 56px; }
-.t-rabese, .t-reader { grid-column: span 6; min-height: 0; flex-direction: row; align-items: center; }
-.t-rabese .tile-icon, .t-reader .tile-icon { width: 88px; height: 88px; border-radius: 22px; margin: 0; flex: none; }
+.t-rabese, .t-reader, .t-mogen, .t-mecord { grid-column: span 6; min-height: 0; flex-direction: row; align-items: center; }
+.t-rabese .tile-icon, .t-reader .tile-icon, .t-mogen .tile-icon, .t-mecord .tile-icon { width: 88px; height: 88px; border-radius: 22px; margin: 0; flex: none; }
 .t-reader .tile-icon { background: var(--bg); padding: 12px; }
-.t-rabese .tile-text, .t-reader .tile-text { max-width: none; flex: 1; }
-.t-rabese .more, .t-reader .more { align-self: flex-end; }
+.t-rabese .tile-text, .t-reader .tile-text, .t-mogen .tile-text, .t-mecord .tile-text { max-width: none; flex: 1; }
+.t-rabese .more, .t-reader .more, .t-mogen .more, .t-mecord .more { align-self: flex-end; }
 
 /* Principles */
 .principles .container { display: grid; grid-template-columns: 5fr 7fr; gap: 64px; align-items: start; }
@@ -136,7 +136,7 @@ section { scroll-margin-top: 72px; }
     .phones { height: 480px; }
     .phone { width: 196px; }
     .phone-2 { width: 214px; }
-    .t-studio, .t-slomoly, .t-egg, .t-maneki, .t-rabese, .t-reader { grid-column: span 12; }
+    .t-studio, .t-slomoly, .t-egg, .t-maneki, .t-rabese, .t-reader, .t-mogen, .t-mecord { grid-column: span 12; }
     .t-studio, .t-slomoly, .t-maneki { min-height: 400px; }
     .principles .container { grid-template-columns: 1fr; gap: 40px; }
     .principles .lead-col { position: static; }
@@ -166,9 +166,9 @@ section { scroll-margin-top: 72px; }
     .t-slomoly .tile-shot { right: 24px; top: auto; bottom: -130px; width: 170px; }
     .t-egg { padding-bottom: 200px; }
     .t-egg .egg-art { width: 180px; height: 180px; border-radius: 44px; }
-    .t-rabese, .t-reader { flex-direction: column; align-items: flex-start; }
-    .t-rabese .tile-icon, .t-reader .tile-icon { width: 64px; height: 64px; border-radius: 16px; }
-    .t-rabese .more, .t-reader .more { align-self: flex-start; }
+    .t-rabese, .t-reader, .t-mogen, .t-mecord { flex-direction: column; align-items: flex-start; }
+    .t-rabese .tile-icon, .t-reader .tile-icon, .t-mogen .tile-icon, .t-mecord .tile-icon { width: 64px; height: 64px; border-radius: 16px; }
+    .t-rabese .more, .t-reader .more, .t-mogen .more, .t-mecord .more { align-self: flex-start; }
     .rules { grid-template-columns: 1fr; gap: 28px; }
     .contact .panel { grid-template-columns: 1fr; padding: 40px 24px; }
 }
