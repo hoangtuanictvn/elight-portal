@@ -355,8 +355,11 @@ policy applies.</p>
         a partner host (assets.moonraise.xyz) or to Hugging Face. As with any download, the host can see
         standard connection data such as your IP address. No meeting content is sent.</li>
     <li><strong>Purchases</strong>: Mecord Pro (monthly, yearly or one-time lifetime) is handled by Apple
-        through StoreKit. We receive no payment details and keep no account; your Pro status is read from
-        Apple on your device.</li>
+        through StoreKit. We receive no payment details and keep no account. To confirm that your Pro purchase
+        is valid (and to restore it on your other devices), Mecord uses RevenueCat: it receives your Apple
+        purchase transactions and an anonymous app-user identifier that RevenueCat generates, and tells the
+        app whether Pro is active. RevenueCat does not receive your name, email, recordings, transcripts or
+        any meeting content, and does not use this data for advertising.</li>
     <li><strong>Ads in the free version</strong>: the free version shows banner-style ads and optional
         rewarded video ads using Google AdMob (section 4). Mecord asks for Apple's tracking permission
         and, where required, for your ad consent. If you choose <em>Ask App Not to Track</em> or do not
