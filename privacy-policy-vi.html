@@ -368,7 +368,17 @@ dụng khác (ví dụ ứng dụng nhắn tin), chính sách của ứng dụng
         phiên bản hệ điều hành, quốc gia và một mã định danh phiên bản ứng dụng. Mecord không bao giờ gửi bản
         ghi âm, bản ghi, bản tóm tắt, ghi chú, hội thoại, tiêu đề cuộc họp hay tên người nói. Ở khu vực yêu cầu
         sự đồng ý, việc này chỉ bắt đầu sau khi bạn đồng ý, và bạn có thể tắt bất cứ lúc nào trong Cài đặt,
-        Chia sẻ thống kê sử dụng ẩn danh.</li>
+        Chia sẻ thống kê sử dụng và báo cáo lỗi ẩn danh.</li>
+    <li><strong>Báo cáo lỗi</strong>: khi ứng dụng gặp sự cố, Mecord có thể gửi báo cáo lỗi qua Firebase Crashlytics
+        (Google): dòng máy, phiên bản iOS, phiên bản ứng dụng và vị trí lỗi trong mã. Báo cáo không bao giờ gồm bản
+        ghi âm, bản ghi, bản tóm tắt, ghi chú, hội thoại, tiêu đề cuộc họp hay tên người nói. Báo cáo theo cùng
+        sự đồng ý và cùng công tắc với thống kê trong Cài đặt, Chia sẻ thống kê sử dụng, hiệu năng và báo cáo lỗi ẩn danh;
+        khi tắt thì không có gì được gửi.</li>
+    <li><strong>Theo dõi hiệu năng</strong>: Mecord dùng Firebase Performance Monitoring (Google) để đo ứng dụng khởi động
+        nhanh đến đâu, các yêu cầu mạng (ví dụ tải model) mất bao lâu và việc chuyển văn bản, tóm tắt hay nạp model
+        mất bao lâu trên thiết bị của bạn, cùng với dòng máy và phiên bản iOS. Mecord không bao giờ nhận bản ghi âm,
+        bản ghi, bản tóm tắt, ghi chú, hội thoại, tiêu đề hay tên người nói. Việc này theo cùng sự đồng ý và cùng công
+        tắc với thống kê và báo cáo lỗi.</li>
     <li><strong>Giới hạn hằng ngày</strong>: bộ đếm lượt chuyển văn bản và tóm tắt của bản miễn phí chỉ được lưu
         trên thiết bị của bạn.</li>
     <li><strong>Góp ý</strong>: "Hỗ trợ" mở ứng dụng email với địa chỉ của chúng tôi. Không có gì được gửi đi
@@ -407,8 +417,8 @@ lận, Google Mobile Ads SDK thu thập và xử lý:</p>
         dụng yêu cầu theo dõi</em> cho mọi ứng dụng.</li>
     <li><strong>Bảng xếp hạng Egg Island.</strong> Xoá mã người chơi, tên hiển thị và điểm trong Cài đặt →
         Quyền riêng tư → Dữ liệu BXH, hoặc gửi email (mục 11).</li>
-    <li><strong>Thống kê của Mecord.</strong> Tắt Cài đặt, Chia sẻ thống kê sử dụng ẩn danh trong Mecord. Việc này
-        dừng Firebase Analytics và đặt lại dữ liệu của nó trên thiết bị.</li>
+    <li><strong>Thống kê và báo cáo lỗi của Mecord.</strong> Tắt Cài đặt, Chia sẻ thống kê sử dụng và báo cáo lỗi
+        ẩn danh trong Mecord. Việc này dừng Firebase Analytics và Crashlytics và đặt lại dữ liệu thống kê trên thiết bị.</li>
     <li><strong>Công cụ từ chối.</strong> Bạn cũng có thể quản lý quảng cáo theo sở thích tại
         <a href="https://adssettings.google.com">adssettings.google.com</a> và
         <a href="https://youradchoices.com">youradchoices.com</a>.</li>

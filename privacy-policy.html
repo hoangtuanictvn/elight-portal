@@ -385,6 +385,16 @@ policy applies.</p>
         recordings, transcripts, summaries, notes, chats, meeting titles or speaker names. In regions that
         require consent it only starts after you agree, and you can switch it off at any time in
         Settings, Share anonymous usage statistics.</li>
+    <li><strong>Crash reports</strong>: when the app crashes, Mecord can send a crash report through
+        Firebase Crashlytics (Google): device model, iOS version, app version and where in the code the
+        crash happened. It never contains your recordings, transcripts, summaries, notes, chats, meeting
+        titles or speaker names. It follows the same consent as analytics and the same switch in Settings,
+        Share anonymous usage, performance and crash reports; with it off, nothing is sent.</li>
+    <li><strong>Performance monitoring</strong>: Mecord uses Firebase Performance Monitoring (Google) to measure
+        how fast the app starts, how long network requests (for example model downloads) take and how long
+        transcribing, summarising and loading a model take on your device, together with the device model and
+        iOS version. It never receives your recordings, transcripts, summaries, notes, chats, titles or speaker
+        names. It follows the same consent and the same switch as analytics and crash reports.</li>
     <li><strong>Daily limits</strong>: the free version's counters for transcripts and summaries are kept
         on your device only.</li>
     <li><strong>Feedback</strong>: "Support" opens your email app addressed to us. Nothing is sent unless
@@ -424,8 +434,9 @@ Google's Mobile Ads SDK collects and processes:</p>
         <em>Allow Apps to Request to Track</em> for all apps.</li>
     <li><strong>Egg Island leaderboard.</strong> Delete your player ID, display name and scores in
         Settings → Privacy → Leaderboard data, or by email (section 11).</li>
-    <li><strong>Mecord analytics.</strong> Turn off Settings, Share anonymous usage statistics in Mecord.
-        This stops Firebase Analytics and resets its data on the device.</li>
+    <li><strong>Mecord analytics and crash reports.</strong> Turn off Settings, Share anonymous usage and
+        crash reports in Mecord. This stops Firebase Analytics and Crashlytics and resets analytics data on
+        the device.</li>
     <li><strong>Opt-out tools.</strong> You can also manage interest-based advertising at
         <a href="https://adssettings.google.com">adssettings.google.com</a> and
         <a href="https://youradchoices.com">youradchoices.com</a>.</li>
