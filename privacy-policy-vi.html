@@ -359,7 +359,9 @@ dụng khác (ví dụ ứng dụng nhắn tin), chính sách của ứng dụng
         video thưởng tùy chọn qua Google AdMob (mục 4). Mecord hỏi quyền theo dõi của Apple và, nơi pháp luật
         yêu cầu, hỏi sự đồng ý về quảng cáo. Nếu bạn chọn <em>Yêu cầu ứng dụng không theo dõi</em> hoặc không
         đồng ý, quảng cáo không được cá nhân hóa (hoặc không hiển thị). Nội dung cuộc họp không bao giờ được
-        chia sẻ với quảng cáo. Mecord Pro gỡ quảng cáo.</li>
+        chia sẻ với quảng cáo. Để hiển thị và đo lường quảng cáo, bộ SDK quảng cáo còn xử lý mã quảng cáo của thiết
+        bị (chỉ khi bạn cho phép theo dõi), địa chỉ IP và vị trí gần đúng suy ra từ đó, cùng dữ liệu tương tác với
+        quảng cáo và dữ liệu chẩn đoán (mục 4). Mecord Pro gỡ quảng cáo.</li>
     <li><strong>Quyền truy cập</strong>: micro (để ghi âm), nhận dạng giọng nói (để chuyển văn bản bằng bộ nhận
         dạng của Apple), thông báo (nhắc việc cục bộ, tùy chọn) và âm thanh nền khi đang ghi âm. Live
         Activity hiển thị trạng thái ghi âm trên màn hình khóa và Dynamic Island.</li>
@@ -368,7 +370,7 @@ dụng khác (ví dụ ứng dụng nhắn tin), chính sách của ứng dụng
         phiên bản hệ điều hành, quốc gia và một mã định danh phiên bản ứng dụng. Mecord không bao giờ gửi bản
         ghi âm, bản ghi, bản tóm tắt, ghi chú, hội thoại, tiêu đề cuộc họp hay tên người nói. Ở khu vực yêu cầu
         sự đồng ý, việc này chỉ bắt đầu sau khi bạn đồng ý, và bạn có thể tắt bất cứ lúc nào trong Cài đặt,
-        Chia sẻ thống kê sử dụng và báo cáo lỗi ẩn danh.</li>
+        Chia sẻ thống kê sử dụng, hiệu năng và báo cáo lỗi ẩn danh.</li>
     <li><strong>Báo cáo lỗi</strong>: khi ứng dụng gặp sự cố, Mecord có thể gửi báo cáo lỗi qua Firebase Crashlytics
         (Google): dòng máy, phiên bản iOS, phiên bản ứng dụng và vị trí lỗi trong mã. Báo cáo không bao giờ gồm bản
         ghi âm, bản ghi, bản tóm tắt, ghi chú, hội thoại, tiêu đề cuộc họp hay tên người nói. Báo cáo theo cùng
@@ -379,6 +381,11 @@ dụng khác (ví dụ ứng dụng nhắn tin), chính sách của ứng dụng
         mất bao lâu trên thiết bị của bạn, cùng với dòng máy và phiên bản iOS. Mecord không bao giờ nhận bản ghi âm,
         bản ghi, bản tóm tắt, ghi chú, hội thoại, tiêu đề hay tên người nói. Việc này theo cùng sự đồng ý và cùng công
         tắc với thống kê và báo cáo lỗi.</li>
+    <li><strong>Tóm tắt những gì nhãn quyền riêng tư trên App Store khai cho Mecord</strong>: mã thiết bị và dữ liệu quảng
+        cáo (cho quảng cáo; chỉ dùng để theo dõi nếu bạn cho phép), tương tác với sản phẩm, vị trí gần đúng (SDK
+        quảng cáo, suy ra từ địa chỉ IP), dữ liệu sự cố, hiệu năng và dữ liệu chẩn đoán khác, lịch sử mua và mã
+        người dùng (RevenueCat, mã ẩn danh gắn với giao dịch mua của bạn). Âm thanh, bản ghi, tóm tắt, ghi chú,
+        danh bạ và vị trí chính xác không được thu thập.</li>
     <li><strong>Giới hạn hằng ngày</strong>: bộ đếm lượt chuyển văn bản và tóm tắt của bản miễn phí chỉ được lưu
         trên thiết bị của bạn.</li>
     <li><strong>Góp ý</strong>: "Hỗ trợ" mở ứng dụng email với địa chỉ của chúng tôi. Không có gì được gửi đi

@@ -374,7 +374,9 @@ policy applies.</p>
         rewarded video ads using Google AdMob (section 4). Mecord asks for Apple's tracking permission
         and, where required, for your ad consent. If you choose <em>Ask App Not to Track</em> or do not
         consent, ads are not personalized (or not shown). Meeting content is never shared with ads.
-        Mecord Pro removes ads.</li>
+        To show and measure ads the ads SDK also processes your device's advertising ID (only if you allow
+        tracking), your IP address and the approximate location derived from it, and ad-interaction and
+        diagnostic data (section 4). Mecord Pro removes ads.</li>
     <li><strong>Permissions</strong>: microphone (to record), speech recognition (to transcribe with
         Apple's recognizer), notifications (optional local task reminders) and background audio while a
         recording is in progress. A Live Activity shows recording status on the lock screen and
@@ -384,7 +386,7 @@ policy applies.</p>
         device model, OS version, country and an app-instance identifier. It never receives your
         recordings, transcripts, summaries, notes, chats, meeting titles or speaker names. In regions that
         require consent it only starts after you agree, and you can switch it off at any time in
-        Settings, Share anonymous usage statistics.</li>
+        Settings, Share anonymous usage, performance and crash reports.</li>
     <li><strong>Crash reports</strong>: when the app crashes, Mecord can send a crash report through
         Firebase Crashlytics (Google): device model, iOS version, app version and where in the code the
         crash happened. It never contains your recordings, transcripts, summaries, notes, chats, meeting
@@ -395,6 +397,11 @@ policy applies.</p>
         transcribing, summarising and loading a model take on your device, together with the device model and
         iOS version. It never receives your recordings, transcripts, summaries, notes, chats, titles or speaker
         names. It follows the same consent and the same switch as analytics and crash reports.</li>
+    <li><strong>Summary of what the App Store privacy label lists for Mecord</strong>: Device ID and advertising
+        data (ads; used for tracking only if you allow it), product interaction, approximate location (ads
+        SDK, derived from your IP address), crash, performance and other diagnostic data, purchase history and
+        a user ID (RevenueCat, an anonymous identifier linked to your purchases). Audio, transcripts, summaries,
+        notes, contacts and precise location are not collected.</li>
     <li><strong>Daily limits</strong>: the free version's counters for transcripts and summaries are kept
         on your device only.</li>
     <li><strong>Feedback</strong>: "Support" opens your email app addressed to us. Nothing is sent unless
