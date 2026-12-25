@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Privacy Policy | Elight Labs (Elight Studio, Slomoly, Rabese, Maneki Dict, Simple Reader, Egg Island, DumpCam, Mogen, Mecord)</title>
+<title>Privacy Policy | Elight Labs (Elight Studio, Slomoly, Rabese, Maneki Dict, Simple Reader, Egg Island, DumpCam, Mogen, Mecord, Crabcut)</title>
 <meta name="color-scheme" content="light dark">
 <link rel="preload" href="/assets/fonts/Geist-Variable.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -29,7 +29,7 @@
 <main class="container doc-layout">
     <div class="doc-head">
         <h1>Privacy Policy</h1>
-        <p class="updated">Effective date: December 20, 2026</p>
+        <p class="updated">Effective date: December 25, 2026</p>
 
         <p>This privacy policy applies to the following mobile apps made by Anh Tuan Hoang, publishing as
         <strong>Elight Labs</strong> ("we", "us"):</p>
@@ -43,6 +43,7 @@
             <li><a href="#dumpcam"><img src="/assets/dumpcam.png" alt="" width="32" height="32"><strong>DumpCam</strong> <span>(Android)</span></a></li>
             <li><a href="#mogen"><img src="/assets/mogen.png" alt="" width="32" height="32"><strong>Mogen</strong> <span>(iPhone and iPad)</span></a></li>
             <li><a href="#mecord"><img src="/assets/mecord.png" alt="" width="32" height="32"><strong>Mecord</strong> <span>(iPhone)</span></a></li>
+            <li><a href="#crabcut"><img src="/assets/crabcut.png" alt="" width="32" height="32"><strong>Crabcut</strong> <span>(iPhone)</span></a></li>
         </ul>
         <p>It explains what information each app handles, how it is used and shared, and the choices you
         have. Sections 1, 2 and 4–11 apply to all apps; section 3 describes each app.</p>
@@ -78,10 +79,10 @@
     <li>We do not collect personal information such as your name, email address, phone number,
         contacts or precise location. The only thing you type that leaves your device is the Egg Island
         leaderboard name you choose.</li>
-    <li>Egg Island (iPhone and Android), DumpCam (Android), Slomoly (iPhone and Android) and the
-        Android versions of Elight Studio and Rabese show ads from Google AdMob. Google collects some
-        device information to show and measure ads, as described in section 4. Slomoly also offers an
-        optional "Pro" purchase that removes ads and the watermark. Maneki Dict, Simple Reader and the
+    <li>Egg Island (iPhone and Android), DumpCam (Android), Slomoly (iPhone and Android), Mecord and
+        Crabcut (iPhone, free versions) and the Android versions of Elight Studio and Rabese show ads from Google AdMob. Google collects some
+        device information to show and measure ads, as described in section 4. Slomoly and Crabcut also
+        offer an optional "Pro" purchase that removes ads and the watermark. Maneki Dict, Simple Reader and the
         iPhone version of Rabese show no ads. Mogen is an SSH client: it connects only to servers you set up, keeps your keys
         and passwords in the iOS Keychain, and has no ads, no analytics and no servers of ours.</li>
 </ul>
@@ -409,9 +410,44 @@ policy applies.</p>
 </ul>
 </section>
 
+<section class="app-block" id="crabcut">
+<h3><img src="/assets/crabcut.png" alt="" width="40" height="40">Crabcut (iPhone)</h3>
+<ul>
+    <li><strong>Your photos and videos</strong>: removing backgrounds, erasing objects, layers and moving effects
+        all run on your device, with Apple's Vision framework and an image model (LaMa) that ships inside the app.
+        Your photos, videos and projects are stored only in the app's private storage and are never uploaded.
+        We run no servers that receive them. Delete a project in the app, use Settings, Delete all projects, or
+        uninstall the app to remove them.</li>
+    <li><strong>Photo library</strong>: Crabcut opens only the photos and videos you pick in the system picker.
+        To save what you make, it asks for permission to add to your library; it cannot read your library.</li>
+    <li><strong>Camera and microphone</strong>: used only while you take a photo or record a video in the app.
+        The microphone records the sound of a video you shoot.</li>
+    <li><strong>Purchases</strong>: Crabcut Pro is handled by Apple through StoreKit. We receive no payment
+        details and keep no account. To confirm that your Pro purchase is valid (and to restore it on your other
+        devices), Crabcut uses RevenueCat: it receives your Apple purchase transactions and an anonymous app-user
+        identifier that RevenueCat generates, and tells the app whether Pro is active. RevenueCat does not receive
+        your name, email, photos, videos or projects, and does not use this data for advertising.</li>
+    <li><strong>Ads in the free version</strong>: the free version shows native and banner ads, a full-screen ad
+        at most now and then, and an optional rewarded video ad that saves without the watermark, using Google
+        AdMob (section 4). Crabcut does not ask for Apple's tracking permission, so the advertising ID is not
+        used and ads are not personalized with it. Where required, Crabcut asks for your ad consent first. To show
+        and measure ads the ads SDK processes your IP address and the approximate location derived from it,
+        device information, and ad-interaction and diagnostic data (section 4). Your photos and videos are never
+        shared with ads. Crabcut Pro removes ads and the watermark.</li>
+    <li><strong>Diagnostics</strong>: Crabcut keeps Apple's crash and memory reports (MetricKit) on your device to
+        help fix problems. They are not sent to us.</li>
+    <li><strong>Summary of what the App Store privacy label lists for Crabcut</strong>: product interaction,
+        approximate location (ads SDK, derived from your IP address), crash and other diagnostic data (ads SDK),
+        purchase history and a user ID (RevenueCat, an anonymous identifier linked to your purchases). None of it
+        is used to track you. Photos, videos, contacts and precise location are not collected.</li>
+    <li><strong>Feedback</strong>: "Contact support" opens your email app addressed to us. Nothing is sent unless
+        you send it yourself.</li>
+</ul>
+</section>
+
 <h2 id="advertising"><span class="num">4.</span> Advertising (Google AdMob)</h2>
 <p>This section applies to Egg Island (iPhone and Android), DumpCam (Android), Slomoly (iPhone and
-Android), Mecord (iPhone, free version) and to Elight Studio and Rabese for Android. We do not collect data for ads ourselves. To show, limit and measure ads and to prevent fraud,
+Android), Mecord and Crabcut (iPhone, free versions) and to Elight Studio and Rabese for Android. We do not collect data for ads ourselves. To show, limit and measure ads and to prevent fraud,
 Google's Mobile Ads SDK collects and processes:</p>
 <ul>
     <li>your device's advertising ID (on iPhone, only if you allow tracking in Egg Island, Slomoly or Mecord),</li>
