@@ -18,6 +18,7 @@ folders: edit pages here.
 | `/egg-island/` | Egg Island (merge puzzle game, `xyz.moonraise.eggisland`) site, English + `-vi`: `index`, `support`, `terms`, `delete-data` (Google Play data deletion URL). Its privacy section is the only one describing a leaderboard, analytics, purchases and iOS tracking |
 | `/mogen/` | Mogen (SSH terminal client, iPhone + iPad, `xyz.moonraise.mogen`) site, English + `-vi`: `index`, `support`, `terms`; privacy at `/privacy-policy.html#mogen`. No ads, no analytics; credentials stay in the iOS Keychain |
 | `/mecord/` | Mecord (offline AI meeting assistant, iPhone, `xyz.moonraise.mecord`) site, English + `-vi`: `index`, `support`, `terms`; privacy at `/privacy-policy.html#mecord`. Free version shows AdMob ads (shared publisher) and uses ATT + UMP consent; recordings and AI stay on device |
+| `/crabcut/` | Crabcut (background remover, layers and moving effects, iPhone, `xyz.moonraise.crabcut.app`) site, English + `-vi`: `index`, `support`, `terms`; privacy at `/privacy-policy.html#crabcut`. Not on the App Store yet (no store button). Free version shows AdMob ads (shared publisher) without tracking and a small watermark; Crabcut Pro removes both; photos and videos are edited on device |
 | `/brand/` | Brand guidelines: logo, colors, type, logo downloads |
 | `/assets/` | Shared CSS/JS (`site.css`, `site.js`, landing-only `home.css`), Geist font, app icons, logo files in `assets/brand/` |
 
