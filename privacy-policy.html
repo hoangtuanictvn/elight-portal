@@ -74,7 +74,7 @@
         permission to track. Its section below lists exactly what it sends.</li>
     <li>Our other apps have no user accounts. Besides Egg Island, the Android versions of Elight Studio
         and Rabese (analytics and crash reports) and both the iPhone and Android versions of Slomoly
-        (analytics, crash reports and performance data) use Firebase; their sections below list
+        and the iPhone apps Mecord and Crabcut (analytics, crash reports and performance data) use Firebase; their sections below list
         what they send.</li>
     <li>We do not collect personal information such as your name, email address, phone number,
         contacts or precise location. The only thing you type that leaves your device is the Egg Island
@@ -434,12 +434,24 @@ policy applies.</p>
         and measure ads the ads SDK processes your IP address and the approximate location derived from it,
         device information, and ad-interaction and diagnostic data (section 4). Your photos and videos are never
         shared with ads. Crabcut Pro removes ads and the watermark.</li>
-    <li><strong>Diagnostics</strong>: Crabcut keeps Apple's crash and memory reports (MetricKit) on your device to
-        help fix problems. They are not sent to us.</li>
-    <li><strong>Summary of what the App Store privacy label lists for Crabcut</strong>: product interaction,
-        approximate location (ads SDK, derived from your IP address), crash and other diagnostic data (ads SDK),
-        purchase history and a user ID (RevenueCat, an anonymous identifier linked to your purchases). None of it
-        is used to track you. Photos, videos, contacts and precise location are not collected.</li>
+    <li><strong>Usage analytics</strong>: Crabcut uses Firebase Analytics (Google) to count how features are used,
+        for example that a background was changed, an effect was added or a picture was saved and in which format,
+        with the app version, device model, iOS version, country and an app-instance identifier. It never receives
+        your photos, videos, projects or file names. It starts only after the consent step where one is required,
+        and you can switch it off at any time in Settings, Share anonymous usage and crash reports.</li>
+    <li><strong>Crash reports</strong>: when the app crashes, Crabcut can send a crash report through Firebase
+        Crashlytics (Google): device model, iOS version, app version and where in the code the crash happened. It
+        never contains your photos, videos or projects. It follows the same consent and the same switch as
+        analytics; Apple's own crash and memory reports (MetricKit) are also kept on your device.</li>
+    <li><strong>Performance monitoring</strong>: Crabcut uses Firebase Performance Monitoring (Google) to measure
+        how fast the app starts and how long cutting out a subject and saving a picture, video or GIF take on your
+        device, with the device model and iOS version. It never receives your photos, videos or projects. It follows
+        the same consent and the same switch as analytics.</li>
+    <li><strong>Summary of what the App Store privacy label lists for Crabcut</strong>: product interaction
+        (Firebase Analytics and the ads SDK), approximate location (derived from your IP address), crash, performance
+        and other diagnostic data (Crashlytics, Performance Monitoring, ads SDK), a device ID (the analytics
+        app-instance identifier), purchase history and a user ID (RevenueCat, an anonymous identifier linked to your
+        purchases). None of it is used to track you. Photos, videos, contacts and precise location are not collected.</li>
     <li><strong>Feedback</strong>: "Contact support" opens your email app addressed to us. Nothing is sent unless
         you send it yourself.</li>
 </ul>
@@ -480,6 +492,9 @@ Google's Mobile Ads SDK collects and processes:</p>
     <li><strong>Mecord analytics and crash reports.</strong> Turn off Settings, Share anonymous usage,
         performance and crash reports in Mecord. This stops Firebase Analytics, Crashlytics and Performance
         Monitoring and resets analytics data on the device.</li>
+    <li><strong>Crabcut analytics and crash reports.</strong> Turn off Settings, Share anonymous usage and crash
+        reports in Crabcut. This stops Firebase Analytics, Crashlytics and Performance Monitoring and resets analytics
+        data on the device.</li>
     <li><strong>Opt-out tools.</strong> You can also manage interest-based advertising at
         <a href="https://adssettings.google.com">adssettings.google.com</a> and
         <a href="https://youradchoices.com">youradchoices.com</a>.</li>

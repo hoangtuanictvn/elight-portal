@@ -75,8 +75,8 @@
         Firebase để phân tích và báo lỗi, có mua trong ứng dụng, và trên iPhone sẽ xin phép bạn trước khi
         theo dõi. Mục riêng của Egg Island bên dưới liệt kê chính xác những gì được gửi đi.</li>
     <li>Các ứng dụng còn lại không có tài khoản người dùng. Ngoài Egg Island, bản Android của Elight Studio
-        và Rabese (phân tích và báo lỗi) và cả bản iPhone lẫn Android của Slomoly (phân tích, báo lỗi và dữ liệu
-        hiệu năng) dùng Firebase; mục riêng của từng ứng dụng bên dưới liệt kê những gì được gửi đi.</li>
+        và Rabese (phân tích và báo lỗi) và cả bản iPhone lẫn Android của Slomoly, cùng Mecord và Crabcut trên
+        iPhone (phân tích, báo lỗi và dữ liệu hiệu năng) dùng Firebase; mục riêng của từng ứng dụng bên dưới liệt kê những gì được gửi đi.</li>
     <li>Chúng tôi không thu thập thông tin cá nhân như tên, email, số điện thoại, danh bạ hay vị trí chính xác.
         Thứ duy nhất bạn tự nhập mà được gửi đi là tên hiển thị trên bảng xếp hạng Egg Island.</li>
     <li>Egg Island (iPhone và Android), DumpCam (Android), Slomoly (iPhone và Android), Mecord và Crabcut
@@ -418,11 +418,23 @@ dụng khác (ví dụ ứng dụng nhắn tin), chính sách của ứng dụng
         lường quảng cáo, bộ SDK quảng cáo xử lý địa chỉ IP và vị trí gần đúng suy ra từ đó, thông tin thiết bị, cùng
         dữ liệu tương tác với quảng cáo và dữ liệu chẩn đoán (mục 4). Ảnh và video của bạn không bao giờ được chia
         sẻ với quảng cáo. Crabcut Pro gỡ quảng cáo và watermark.</li>
-    <li><strong>Chẩn đoán</strong>: Crabcut giữ báo cáo sự cố và bộ nhớ của Apple (MetricKit) trên thiết bị để
-        giúp sửa lỗi. Chúng không được gửi cho chúng tôi.</li>
+    <li><strong>Thống kê sử dụng</strong>: Crabcut dùng Firebase Analytics (Google) để đếm cách các tính năng được
+        dùng, ví dụ đã đổi nền, đã thêm hiệu ứng hoặc đã lưu ảnh và ở định dạng nào, cùng phiên bản ứng dụng, dòng
+        máy, phiên bản iOS, quốc gia và một mã định danh phiên bản ứng dụng. Crabcut không bao giờ gửi ảnh, video,
+        dự án hay tên tệp của bạn. Nơi cần sự đồng ý, thống kê chỉ bắt đầu sau bước đồng ý, và bạn tắt được bất cứ
+        lúc nào trong Settings, Share anonymous usage and crash reports (ứng dụng chưa có tiếng Việt).</li>
+    <li><strong>Báo cáo lỗi</strong>: khi ứng dụng gặp sự cố, Crabcut có thể gửi báo cáo lỗi qua Firebase
+        Crashlytics (Google): dòng máy, phiên bản iOS, phiên bản ứng dụng và vị trí trong mã nơi xảy ra lỗi. Báo cáo
+        không bao giờ chứa ảnh, video hay dự án của bạn. Nó theo cùng sự đồng ý và cùng công tắc với thống kê; báo
+        cáo sự cố và bộ nhớ của Apple (MetricKit) cũng được giữ trên thiết bị.</li>
+    <li><strong>Theo dõi hiệu năng</strong>: Crabcut dùng Firebase Performance Monitoring (Google) để đo ứng dụng
+        khởi động nhanh thế nào và việc tách chủ thể, lưu ảnh, video hay GIF mất bao lâu trên thiết bị, cùng dòng máy
+        và phiên bản iOS. Crabcut không bao giờ gửi ảnh, video hay dự án của bạn. Nó theo cùng sự đồng ý và cùng công
+        tắc với thống kê.</li>
     <li><strong>Tóm tắt những gì nhãn quyền riêng tư trên App Store khai cho Crabcut</strong>: tương tác với sản
-        phẩm, vị trí gần đúng (SDK quảng cáo, suy ra từ địa chỉ IP), dữ liệu sự cố và chẩn đoán khác (SDK quảng
-        cáo), lịch sử mua hàng và một mã người dùng (RevenueCat, mã ẩn danh gắn với giao dịch). Không dữ liệu nào
+        phẩm (Firebase Analytics và SDK quảng cáo), vị trí gần đúng (suy ra từ địa chỉ IP), dữ liệu sự cố, hiệu năng
+        và chẩn đoán khác (Crashlytics, Performance Monitoring, SDK quảng cáo), một mã thiết bị (mã phiên bản ứng dụng
+        của Analytics), lịch sử mua hàng và một mã người dùng (RevenueCat, mã ẩn danh gắn với giao dịch). Không dữ liệu nào
         được dùng để theo dõi bạn. Ảnh, video, danh bạ và vị trí chính xác không được thu thập.</li>
     <li><strong>Góp ý</strong>: "Liên hệ hỗ trợ" mở ứng dụng email với địa chỉ của chúng tôi. Không có gì được gửi
         trừ khi bạn tự gửi.</li>
@@ -462,6 +474,8 @@ lận, Google Mobile Ads SDK thu thập và xử lý:</p>
         Quyền riêng tư → Dữ liệu BXH, hoặc gửi email (mục 11).</li>
     <li><strong>Thống kê và báo cáo lỗi của Mecord.</strong> Tắt Cài đặt, Chia sẻ thống kê sử dụng, hiệu năng
         và báo cáo lỗi ẩn danh trong Mecord. Việc này dừng Firebase Analytics, Crashlytics và Performance Monitoring và đặt lại dữ liệu thống kê trên thiết bị.</li>
+    <li><strong>Thống kê và báo cáo lỗi của Crabcut.</strong> Tắt Settings, Share anonymous usage and crash reports
+        trong Crabcut. Việc này dừng Firebase Analytics, Crashlytics và Performance Monitoring và đặt lại dữ liệu thống kê trên thiết bị.</li>
     <li><strong>Công cụ từ chối.</strong> Bạn cũng có thể quản lý quảng cáo theo sở thích tại
         <a href="https://adssettings.google.com">adssettings.google.com</a> và
         <a href="https://youradchoices.com">youradchoices.com</a>.</li>
