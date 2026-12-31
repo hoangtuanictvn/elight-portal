@@ -8,7 +8,7 @@ folders: edit pages here.
 | --- | --- |
 | `/` | Elight Labs landing page: one card per app, each linking only to the app's own page |
 | `/app-ads.txt` | AdMob authorized sellers, must stay at the domain root |
-| `/privacy-policy.html` | Shared privacy policy for all apps (anchors `#elight-studio`, `#slomoly`, `#rabese`, `#maneki-dict`, `#simple-reader`, `#egg-island`, `#dumpcam`, `#mogen`, `#mecord`, `#crabcut`, `#travelrecap`); linked from Google Play, App Store and AdMob |
+| `/privacy-policy.html` | Shared privacy policy for all apps (anchors `#elight-studio`, `#slomoly`, `#rabese`, `#maneki-dict`, `#simple-reader`, `#egg-island`, `#dumpcam`, `#mogen`, `#mecord`, `#crabcut`, `#travelcut`); linked from Google Play, App Store and AdMob |
 | `/privacy-policy-vi.html` | Vietnamese version |
 | `/elight-studio/` | Elight Studio site: `index`, `support` |
 | `/slomoly/` | Slomoly site: `index`, `support`, `terms` |
@@ -19,7 +19,7 @@ folders: edit pages here.
 | `/mogen/` | Mogen (SSH terminal client, iPhone + iPad, `xyz.moonraise.mogen`) site, English + `-vi`: `index`, `support`, `terms`; privacy at `/privacy-policy.html#mogen`. No ads, no analytics; credentials stay in the iOS Keychain |
 | `/mecord/` | Mecord (offline AI meeting assistant, iPhone + Android, `xyz.moonraise.mecord` on both) site, English + `-vi`: `index`, `support`, `terms`; privacy at `/privacy-policy.html#mecord`. Free version shows AdMob ads (shared publisher) and uses UMP consent (plus ATT on iPhone); Pro via RevenueCat on iPhone, Google Play Billing directly on Android; recordings and AI stay on device |
 | `/crabcut/` | Crabcut (background remover, layers and moving effects, iPhone, `xyz.moonraise.crabcut.app`) site, English + `-vi`: `index`, `support`, `terms`; privacy at `/privacy-policy.html#crabcut`. Not on the App Store yet (no store button). Free version shows AdMob ads (shared publisher) without tracking and a small watermark; Crabcut Pro removes both; photos and videos are edited on device |
-| `/travelrecap/` | TravelRecap (animated 3D globe travel videos, iPhone, iOS 18+, `xyz.moonraise.travelrecap`, App Store id 6852163165) site, English + `-vi`: `index`, `support`, `terms`; privacy at `/privacy-policy.html#travelrecap`. Not on the App Store yet (no store button, "Coming soon" note). Free plan: opt-in AdMob rewarded ads (shared publisher, no tracking prompt) remove the "Made with TravelRecap" watermark; Pro via RevenueCat; trips stay on device, no analytics |
+| `/travelcut/` | TravelCut (animated 3D globe travel videos, iPhone, iOS 18+, `xyz.moonraise.travelcut`, App Store id 6852163165) site, English + `-vi`: `index`, `support`, `terms`; privacy at `/privacy-policy.html#travelcut`. Not on the App Store yet (no store button, "Coming soon" note). Free plan: opt-in AdMob rewarded ads (shared publisher, no tracking prompt) remove the "Made with TravelCut" watermark; Pro via RevenueCat; trips stay on device, no analytics |
 | `/brand/` | Brand guidelines: logo, colors, type, logo downloads |
 | `/assets/` | Shared CSS/JS (`site.css`, `site.js`, landing-only `home.css`), Geist font, app icons, logo files in `assets/brand/` |
 
